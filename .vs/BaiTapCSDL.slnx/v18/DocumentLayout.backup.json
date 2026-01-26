@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|d:\\lethanhtuong_winform\\lethanhtuong_2123110128\\baitapcsdl\\baitapcsdl\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|solutionrelative:baitapcsdl\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|d:\\lethanhtuong_winform\\lethanhtuong_2123110128\\baitapcsdl\\baitapcsdl\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|solutionrelative:baitapcsdl\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|d:\\lethanhtuong_winform\\lethanhtuong_2123110128\\baitapcsdl\\baitapcsdl\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|solutionrelative:baitapcsdl\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|d:\\lethanhtuong_winform\\lethanhtuong_2123110128\\baitapcsdl\\baitapcsdl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|solutionrelative:baitapcsdl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|d:\\lethanhtuong_winform\\lethanhtuong_2123110128\\baitapcsdl\\baitapcsdl\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|solutionrelative:baitapcsdl\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{135D9EC5-6333-4AA5-9819-3DBDFCFFF941}|BaiTapCSDL\\BaiTapCSDL.csproj|D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\baitapcsdl\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{135D9EC5-6333-4AA5-9819-3DBDFCFFF941}|BaiTapCSDL\\BaiTapCSDL.csproj|solutionrelative:baitapcsdl\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|d:\\lethanhtuong_winform\\lethanhtuong_2123110128\\baitapcsdl\\baitapcsdl\\baitapcsdl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E9B2091B-8692-F6BF-6287-D4B4C252B9B0}|BaiTapCSDL\\BaiTapCSDL.csproj|solutionrelative:baitapcsdl\\baitapcsdl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Program.cs",
+              "RelativeDocumentMoniker": "BaiTapCSDL\\Program.cs",
+              "ToolTip": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Program.cs",
+              "RelativeToolTip": "BaiTapCSDL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T08:08:04.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.cs",
+              "RelativeDocumentMoniker": "BaiTapCSDL\\Form1.cs",
+              "ToolTip": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.cs [Design]*",
+              "RelativeToolTip": "BaiTapCSDL\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T07:53:04.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.cs",
+              "RelativeDocumentMoniker": "BaiTapCSDL\\Form1.cs",
+              "ToolTip": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.cs",
+              "RelativeToolTip": "BaiTapCSDL\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T08:02:24.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.cs",
+              "RelativeDocumentMoniker": "BaiTapCSDL\\Form1.cs",
+              "ToolTip": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.cs [Design]",
+              "RelativeToolTip": "BaiTapCSDL\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T05:56:00.082Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "BaiTapCSDL\\Form1.Designer.cs",
+              "ToolTip": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.Designer.cs",
+              "RelativeToolTip": "BaiTapCSDL\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T08:02:49.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.resx",
+              "RelativeDocumentMoniker": "BaiTapCSDL\\Form1.resx",
+              "ToolTip": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\Form1.resx",
+              "RelativeToolTip": "BaiTapCSDL\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-09T08:37:36.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaiTapCSDL.csproj",
+              "DocumentMoniker": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\BaiTapCSDL.csproj",
+              "RelativeDocumentMoniker": "BaiTapCSDL\\BaiTapCSDL.csproj",
+              "ToolTip": "D:\\lethanhtuong_winform\\LeThanhTuong_2123110128\\BaiTapCSDL\\BaiTapCSDL\\BaiTapCSDL.csproj",
+              "RelativeToolTip": "BaiTapCSDL\\BaiTapCSDL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-09T09:02:33.271Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
